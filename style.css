@@ -1,0 +1,123 @@
+.b1 {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  font-family: Arial, sans-serif; /* Kiểu chữ không chân hiện đại */
+  font-weight: 800;
+  text-transform: uppercase;
+
+  /* 1. Tạo màu nền gradient */
+  background: linear-gradient(to bottom, #f17211, #ffc107);
+
+  /* 2. Cắt nền theo khuôn của chữ - PHẢI CÓ DÒNG NÀY */
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  /* 3. Làm màu gốc của chữ trong suốt để hiện nền gradient ở dưới */
+  color: transparent;
+
+  display: inline-block; /* Đảm bảo khối nền ôm sát chữ */
+  text-align: center;
+  width: 100%; /* Căn giữa chữ */
+}
+.tho {
+  /* 1. Chọn kiểu chữ không chân hiện đại */
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  /* 2. Làm chữ nghiêng như trong ảnh mẫu */
+  font-style: italic;
+
+  /* 3. Độ dày chữ (để hơi đậm một chút cho dễ đọc trên nền đỏ) */
+  font-weight: 500;
+
+  /* 4. Khoảng cách giữa các dòng thơ (Line-height trong bài 12) */
+  line-height: 1;
+
+  /* 5. Căn giữa đoạn thơ */
+  text-align: center;
+
+  /* 6. Màu chữ trắng tinh khôi cho nổi bật */
+  color: #ffffff;
+}
+
+table {
+  width: 60%;
+  margin: 30px auto; /* Căn giữa bảng và tạo khoảng cách trên dưới */
+  /* 1. Chọn kiểu chữ không chân hiện đại */
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  /* 2. Làm chữ nghiêng như trong ảnh mẫu */
+  font-style: italic;
+
+  /* 3. Độ dày chữ (để hơi đậm một chút cho dễ đọc trên nền đỏ) */
+  font-weight: 500;
+
+  /* 4. Khoảng cách giữa các dòng thơ (Line-height trong bài 12) */
+  line-height: 1.5;
+
+  /* 5. Căn giữa đoạn thơ */
+  text-align: center;
+
+  /* 6. Màu chữ trắng tinh khôi cho nổi bật */
+  color: #ffffff;
+  border-collapse: collapse; /* Gộp đường viền của bảng */
+}
+th,
+td {
+  /* Căn giữa bảng và tạo khoảng cách trên dưới */
+  border: 7px solid #ffd700; /* Đặt đường viền cho mỗi ô */
+  border-image-source: linear-gradient(to bottom, #ffd700, #b8860b);
+  border-image-slice: 1;
+  padding: 10px;
+  text-align: center; /* Đưa chữ ra giữa mỗi ô */
+}
+body {
+  background-color: rgba(180, 6, 6, 0.878);
+  border: 10px solid #ffd700;
+}
+a {
+  display: inline-block;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 15px 30px;
+  background: linear-gradient(to right, #ffeb3b, #fb8c00); /* Vàng lấp lánh */
+  color: #d32f2f; /* Chữ màu đỏ cho nổi */
+  text-decoration: none; /* Bỏ gạch chân mặc định */
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 50px; /* Bo tròn tít tắp như viên thuốc */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease; /* Làm hiệu ứng mượt mà hơn */
+  cursor: pointer;
+  text-align: center;
+}
+a:hover {
+  transform: translateY(-5px); /* Nút bay nhẹ lên trên */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+}
+
+.a1 {
+  text-align: center; /* Căn giữa tất cả các phần tử con bên trong nó */
+  width: 100%; /* Đảm bảo nó rộng hết cỡ để có không gian căn giữa */
+  margin-top: 20px; /* Cách cái bảng ở trên ra cho thoáng */
+}
+
+img {
+  display: block;
+  max-width: 90%; /* Đảm bảo ảnh không bị tràn màn hình */
+  height: auto;
+  border-radius: 20px;
+  padding: 10px;
+  background: linear-gradient(to right, #f3cb1a, #fb8c00);
+}
+
+.i1 {
+  display: flex;
+  justify-content: center; /* Căn giữa theo chiều ngang */
+  align-items: center; /* Căn giữa theo chiều dọc (nếu cần) */
+  width: 100%; /* Đảm bảo khung rộng hết cỡ để có chỗ mà căn */
+  margin: 20px 0;
+}
